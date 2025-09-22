@@ -5,3 +5,15 @@
     }
   }
 }
+
+
+
+// {
+//   "compilerOptions": {
+//     "baseUrl": ".",          // 👈 important
+//     "paths": {
+//       "@/*": ["*"]
+//     }
+//   }
+// }
+
